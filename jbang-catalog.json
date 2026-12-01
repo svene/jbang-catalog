@@ -1,0 +1,8 @@
+{
+  "aliases": {
+    "tta": {
+      "script-ref": "tta@svene/2026-11-29_tta-scaffolder",
+      "description": "TTA Scaffolder: generate a Triptych Quarkus project, one commit per step (https://github.com/svene/2026-11-29_tta-scaffolder)"
+    }
+  }
+}
